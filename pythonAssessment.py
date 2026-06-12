@@ -15,7 +15,6 @@ def count_specific_word(text,searchword):
         if word==searchword_low:
             count+=1
 
-    print(f'{searchword} occurs {count} times')
     return count
 
 
@@ -44,7 +43,6 @@ def identify_most_common_word(str):
             max_count=count
             most_common=word
 
-    print(f'The most common word is :{most_common} occuring :{max_count} times')
     return most_common
 
 
@@ -61,9 +59,7 @@ def calculate_average_word_length(str):
     for word in word_list:
         total_letters+=len(word)
     
-    average= total_letters/len(word_list)
-    print(f'Average word length:{average}')
-    return average
+    return total_letters/len(word_list)
 
 
 def count_paragraphs(str):
@@ -75,7 +71,6 @@ def count_paragraphs(str):
         if line.strip():
             paragraph_count+=1
 
-    print(f'Total paragraphs:{paragraph_count}')
     return paragraph_count
 
 
@@ -89,5 +84,5 @@ def count_sentences(str):
     for char in str:
         if char in punctuation:
             sentence_count+=1
-    print(f'Total sentences:{sentence_count}')
+    
     return sentence_count
